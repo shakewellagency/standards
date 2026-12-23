@@ -19,7 +19,10 @@ This project follows the [Shakewell standards](https://github.com/shakewellagenc
 
 ## Laravel
 
-- Follow [Laravel best practices](https://github.com/alexeymezenin/laravel-best-practices): validation in Form Request classes, business logic in service classes, eager loading instead of queries in Blade, and `config()` instead of `env()` outside config files.
+- Follow the guidelines [Laravel Boost](https://github.com/laravel/boost) installs in this project, and use its documentation search before you write code against Laravel or one of its packages. Keep client names and details out of the queries.
+- After changing PHP files, run `vendor/bin/pint --dirty` and keep what it fixes.
+- Where the Laravel documentation doesn't settle a question, follow [Spatie's Laravel and PHP guidelines](https://spatie.be/guidelines/laravel).
+- Validation in Form Request classes, business logic in service classes, eager loading instead of queries in Blade, and `config()` instead of `env()` outside config files.
 - Use the tools Laravel ships with before adding a package.
 
 ## React and Next.js
