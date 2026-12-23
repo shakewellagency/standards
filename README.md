@@ -54,6 +54,10 @@ Not covered yet: mobile apps, infrastructure and deployment, and content and SEO
 
 Open a pull request. Say what changes for a developer on a project, and add a changelog line. This repository is public: no client, staff or host names anywhere in it.
 
+## Licence
+
+The pages are under [CC BY 4.0](LICENSE-CC-BY-4.0): reuse them with credit to Shakewell. The code in `scripts/` and the files in `templates/` are under the [MIT licence](LICENSE-MIT). The references we link to keep their own licences.
+
 ## Made by Shakewell
 
 These are the standards behind the sites, applications and [free WordPress plugins](https://github.com/orgs/shakewellagency/repositories?q=shakewell-) that [Shakewell](https://shakewell.agency) builds. Use them, fork them and send fixes.
