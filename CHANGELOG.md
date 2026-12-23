@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Licence added: CC BY 4.0 for the pages, MIT for `scripts/` and `templates/`.
+
 ## 0.1.0 (2026-12-23)
 
 First version, in review with the Shakewell team.
