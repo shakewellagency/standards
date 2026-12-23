@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Laravel: Laravel best practices replaced by Laravel Boost (baseline), Laravel Pint (enforced), and Spatie's guidelines and the Laravel documentation (reference). The old reference had gone quiet and has no licence.
+
 ## 0.1.0 (2026-12-23)
 
 First version, in review with the Shakewell team.

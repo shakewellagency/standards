@@ -46,8 +46,35 @@
       "reviewed": "2026-12-23"
     },
     {
-      "name": "Laravel best practices",
-      "repo": "alexeymezenin/laravel-best-practices",
+      "name": "Laravel Boost",
+      "repo": "laravel/boost",
+      "page": "standards/laravel.md",
+      "use": "baseline",
+      "release": "v2.11.2",
+      "notify": "major",
+      "reviewed": "2026-12-23"
+    },
+    {
+      "name": "Laravel Pint",
+      "repo": "laravel/pint",
+      "page": "standards/laravel.md",
+      "use": "enforced",
+      "release": "v1.33.0",
+      "notify": "major",
+      "reviewed": "2026-12-23"
+    },
+    {
+      "name": "Spatie guidelines",
+      "repo": "spatie/guidelines-skills",
+      "page": "standards/laravel.md",
+      "use": "reference",
+      "release": "1.1.0",
+      "notify": "minor",
+      "reviewed": "2026-12-23"
+    },
+    {
+      "name": "Laravel documentation",
+      "repo": "laravel/docs",
       "page": "standards/laravel.md",
       "use": "reference",
       "release": null,

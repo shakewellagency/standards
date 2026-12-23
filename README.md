@@ -14,7 +14,10 @@ Every Shakewell site and application starts from the same baseline. Where a good
 | [Interface design](standards/interface-design.md) | [Web Interface Guidelines](https://github.com/vercel-labs/web-interface-guidelines) | Checklist |
 | [WordPress](standards/wordpress.md) | [WordPress Coding Standards](https://github.com/WordPress/WordPress-Coding-Standards) | Enforced |
 | | [10up Engineering Best Practices](https://github.com/10up/Engineering-Best-Practices) | Reference |
-| [Laravel](standards/laravel.md) | [Laravel best practices](https://github.com/alexeymezenin/laravel-best-practices) | Reference |
+| [Laravel](standards/laravel.md) | [Laravel Boost](https://github.com/laravel/boost) | Baseline |
+| | [Laravel Pint](https://github.com/laravel/pint) | Enforced |
+| | [Spatie guidelines](https://github.com/spatie/guidelines-skills) | Reference |
+| | [Laravel documentation](https://github.com/laravel/docs) | Reference |
 | [React and Next.js](standards/react-nextjs.md) | [Bulletproof React](https://github.com/alan2207/bulletproof-react) | Reference |
 | [Security](standards/security.md) | [OWASP Application Security Verification Standard](https://github.com/OWASP/ASVS) | Checklist |
 | [Launch](standards/launch.md) | [Front-End Checklist](https://github.com/thedaviddias/Front-End-Checklist) | Checklist |
