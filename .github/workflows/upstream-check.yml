@@ -1,0 +1,51 @@
+name: Upstream check
+
+# At the start of each month, compares upstream.json with GitHub. When a
+# reference needs a look, opens one issue, "Upstream standards review", or
+# updates it if it is already open. See MAINTAINING.md.
+
+on:
+  schedule:
+    - cron: '17 21 1 * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: upstream-check
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Compare upstream.json with GitHub
+        id: check
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: node scripts/check-upstream.mjs > report.md
+
+      - name: Show the report
+        run: cat report.md >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Open or update the review issue
+        if: steps.check.outputs.findings != '0'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          title='Upstream standards review'
+          number=$(gh issue list --state open --limit 200 --json number,title \
+            --jq "map(select(.title == \"$title\")) | .[0].number // empty")
+          if [ -n "$number" ]; then
+            gh issue edit "$number" --body-file report.md
+          else
+            gh issue create --title "$title" --body-file report.md
+          fi
