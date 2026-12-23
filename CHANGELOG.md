@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- `CODEOWNERS` added. The Laravel Developers team owns the repository and is asked to review every pull request.
+
 ## 0.1.0 (2026-12-23)
 
 First version, in review with the Shakewell team.

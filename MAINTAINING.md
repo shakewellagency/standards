@@ -4,7 +4,7 @@ How this repository is kept current.
 
 ## Owner
 
-One person at Shakewell owns this repository and approves every change. Once a `CODEOWNERS` file names them, GitHub asks them to review every pull request. Until then the repository admins approve changes.
+The Laravel Developers team at Shakewell owns this repository and approves every change. The [`CODEOWNERS`](.github/CODEOWNERS) file names them, so GitHub asks them to review every pull request.
 
 ## Reviewing the references
 
