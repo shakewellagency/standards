@@ -1,0 +1,84 @@
+{
+  "reviewEveryDays": 180,
+  "dormantAfterDays": 540,
+  "references": [
+    {
+      "name": "Modern Web Guidance",
+      "repo": "GoogleChrome/modern-web-guidance",
+      "page": "standards/web-platform.md",
+      "use": "baseline",
+      "release": "v1.0.5",
+      "notify": "minor",
+      "reviewed": "2026-12-23"
+    },
+    {
+      "name": "Web Interface Guidelines",
+      "repo": "vercel-labs/web-interface-guidelines",
+      "page": "standards/interface-design.md",
+      "use": "checklist",
+      "release": null,
+      "reviewed": "2026-12-23"
+    },
+    {
+      "name": "Astryx",
+      "repo": "meta/astryx",
+      "page": "standards/interface-design.md",
+      "use": "watching",
+      "release": "v0.7.33",
+      "notify": "major",
+      "reviewed": "2026-12-23"
+    },
+    {
+      "name": "WordPress Coding Standards",
+      "repo": "WordPress/WordPress-Coding-Standards",
+      "page": "standards/wordpress.md",
+      "use": "enforced",
+      "release": "3.4.1",
+      "notify": "patch",
+      "reviewed": "2026-12-23"
+    },
+    {
+      "name": "10up Engineering Best Practices",
+      "repo": "10up/Engineering-Best-Practices",
+      "page": "standards/wordpress.md",
+      "use": "reference",
+      "release": null,
+      "reviewed": "2026-12-23"
+    },
+    {
+      "name": "Laravel best practices",
+      "repo": "alexeymezenin/laravel-best-practices",
+      "page": "standards/laravel.md",
+      "use": "reference",
+      "release": null,
+      "reviewed": "2026-12-23"
+    },
+    {
+      "name": "Bulletproof React",
+      "repo": "alan2207/bulletproof-react",
+      "page": "standards/react-nextjs.md",
+      "use": "reference",
+      "release": null,
+      "reviewed": "2026-12-23"
+    },
+    {
+      "name": "OWASP ASVS",
+      "repo": "OWASP/ASVS",
+      "page": "standards/security.md",
+      "use": "checklist",
+      "release": "v5.0.0_release",
+      "ignoreTags": ["latest"],
+      "notify": "minor",
+      "reviewed": "2026-12-23"
+    },
+    {
+      "name": "Front-End Checklist",
+      "repo": "thedaviddias/Front-End-Checklist",
+      "page": "standards/launch.md",
+      "use": "checklist",
+      "release": "v2.0",
+      "notify": "minor",
+      "reviewed": "2026-12-23"
+    }
+  ]
+}
