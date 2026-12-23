@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- `Upstream check` workflow added. It runs `scripts/check-upstream.mjs` at the start of each month and opens or updates one review issue.
+
 ## 0.1.0 (2026-12-23)
 
 First version, in review with the Shakewell team.

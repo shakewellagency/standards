@@ -23,6 +23,8 @@ Run it with Node.js 20 or later. It needs no install.
 node scripts/check-upstream.mjs
 ```
 
+The [Upstream check](.github/workflows/upstream-check.yml) workflow runs it at the start of each month. When a reference needs a look it opens one issue, "Upstream standards review", or updates that issue if it is already open. You can also start it by hand from the Actions tab. GitHub pauses scheduled workflows in a public repository after 60 days without activity, so if this repository has been quiet, check the Actions tab and switch it back on.
+
 To review a reference:
 
 1. Read its release notes, or its commits, since the release we recorded.
